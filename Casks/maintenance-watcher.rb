@@ -1,6 +1,6 @@
 cask "maintenance-watcher" do
-  version "0.8.0"
-  sha256 "bea2ecc06b736ed9fe007913d7784443991b544919df2590c19f4cb32db5efb3"
+  version "0.8.1"
+  sha256 "3592490bb99d0d8da16cf98ec743dff87e53614a76c6081242dc2d40789486ce"
 
   url "https://github.com/thorsten/maintenance-watcher/releases/download/v#{version}/MaintenanceWatcher-#{version}.dmg"
   name "Maintenance Watcher"
