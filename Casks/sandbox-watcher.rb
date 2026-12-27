@@ -1,6 +1,6 @@
 cask "sandbox-watcher" do
-  version "0.13.0"
-  sha256 "c63ea90261233f4a418ff064160ea9e48c6c94803bc9c7d485e6fafc445fff62"
+  version "0.13.1"
+  sha256 "57c5a8fa631c7e9c665ef86e6e3788c476419e2b1e89c4ee830af1a752621535"
 
   url "https://github.com/thorsten/sandbox-watcher/releases/download/v#{version}/Sandbox.Watcher_#{version}_aarch64.dmg"
   name "Sandbox Watcher"
